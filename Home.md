@@ -4,6 +4,7 @@ This website collects material for the PhD courses **IProML: Introduction to Pro
 The courses are held
 - in April-June 2022 at Scuola Normale Superiore, Pisa
 - by [Andrea Vandin](https://www.santannapisa.it/en/andrea-vandin) and [Daniele Licari](https://www.linkedin.com/in/daniele-licari/)
+- online using MS Teams
 
 The right-sidebar can be used to navigate pages related to the course, e.g., to retrieve slides, code and assignments for our Lectures. 
 
