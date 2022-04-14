@@ -9,6 +9,10 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 ---
 
+# CALENDAR
+Please find the calendar [here](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/IProMLSyllabusAndCalendar.pdf)
+
+
 # SYLLABUS INFORMATION
 
 **Course responsibles**: 
