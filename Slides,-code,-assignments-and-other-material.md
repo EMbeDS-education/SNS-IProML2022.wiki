@@ -63,12 +63,15 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
         * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) 
     * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
+    * Cool Assignment :sunglasses: : Reviews of The CaPythonE Restaurant [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/assignments//05Functions_TheCaPythone_Assignments.ipynb)
+       - We suggest you to do the first 2 or 3 assignments from the first set, then focus on this with our live help, then complete the others at home
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class04.xlsx)
-* CSV files with SIR model data:
+
+<!--* CSV files with SIR model data:
   * [CSV for the case R_0 = 0.25](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_0.25.cdat) 
   * [CSV for the case R_0 = 0.50](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_0.50.cdat)
   * [CSV for the case R_0 = 1.00](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_1.00.cdat)
-  * [CSV for the case R_0 = 2.00](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_2.00.cdat)
+  * [CSV for the case R_0 = 2.00](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_2.00.cdat)-->
 
 ### Class 6:
 * Jupyter notebooks: 
