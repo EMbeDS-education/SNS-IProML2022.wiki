@@ -64,6 +64,7 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
     * Cool Assignment :sunglasses: : Reviews of The CaPythonE Restaurant [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/assignments/05Functions_TheCaPythone_Assignments.ipynb)
        - We suggest you to do the first 2 or 3 assignments from the first set, then focus on this with our live help, then complete the others at home
+
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class04.xlsx)
 
 <!--* CSV files with SIR model data:
@@ -85,9 +86,7 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
            * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/otherpath/test_import_nb_Copy1.ipynb)
     * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb)
-* Kahoot
-   * [Results of the Kahoot 1](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class05.xlsx)
-   * [Results of the Kahoot 2](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class06.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class05.xlsx)
 
 ### Class 7:
 * Jupyter notebooks: 
@@ -101,7 +100,7 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
     - [Compact version with only tool-related instructions](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/slides/processMining/ProcessMiningTutorialShortx6.pdf)
   - Necessary CSV files
     - For easiness of use, both CSV files get downloaded by the PM4Py notebook
-
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class06.xlsx)
 
 ---
 
