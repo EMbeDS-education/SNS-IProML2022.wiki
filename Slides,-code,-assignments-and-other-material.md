@@ -89,6 +89,20 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
    * [Results of the Kahoot 1](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class05.xlsx)
    * [Results of the Kahoot 2](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class06.xlsx)
 
+### Class 7:
+* Jupyter notebooks: 
+    * [Course closing](
+https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/07Course_closing.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/07Course_closing.ipynb)
+    * [PM4Py example](
+https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/07ProcessMining.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/07ProcessMining.ipynb)
+    * [Slides on Disco tutorial](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/slides/processMining/ProcessMiningTutorial.pdf) ([pptx](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/slides/processMining/ProcessMiningTutorial.pptx))
+    - [Compact version with only tool-related instructions](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/slides/processMining/ProcessMiningTutorialShortx6.pdf)
+  - Necessary CSV files
+    - For easiness of use, both CSV files get downloaded by the PM4Py notebook
+
+
 ---
 
 # Module 2
