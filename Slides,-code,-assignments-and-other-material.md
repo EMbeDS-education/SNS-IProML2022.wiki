@@ -137,3 +137,53 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
     - [KNIME Overview](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/knime/OverviewKnime.pdf)
       - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
   - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
+
+
+
+
+# Module 2
+### Classes 1-3: 
+* Jupyter notebooks: 
+    * [Course and project description](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
+        * Alternatively,[NLP Newgroup Project](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU?usp=sharing)
+
+    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/assignments/M2_01NumPy_Assignments.ipynb)
+
+
+    * [Exploratory Data Analysis (EDA) on the Titanic Dataset & Project work](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
+
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class0_Module2.xlsx)
+
+
+### Class 4-6: 
+- Jupyter notebooks: 
+  - [BreastCancer 1: Preprocessing and EDA & Project work](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_04BreastCancer_Preprocessing.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_04BreastCancer_Preprocessing.ipynb)
+
+  - [BreastCancer 2: Unsupervised ML & Project work](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb)
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/assignments/M2_05PCA_TSNE_KMeans_Images_Assignments.ipynb)
+
+  - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb)
+
+* [Wisconsin Breast Cancer Dataset](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/data/WBCD.csv)
+
+### Class 7: 
+
+* KNIME material
+  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/knime/Breast_Cancer_Analysis.knar)
+  - [KNIME Dowload website](https://www.knime.com/downloads)
+  - [KNIME Learning website](https://www.knime.com/learning)
+    - [Getting started guide](https://www.knime.com/getting-started-guide)
+    - [KNIME Overview](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/knime/OverviewKnime.pdf)
+      - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
+  - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
+    - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/KNIME_Introduction_20210208.pptx)
+ - You can get [KNIME certifications](https://www.knime.com/certification-program) for free
+   - Thanks to our collaborations with KNIME
+   - Jut ask information to us
