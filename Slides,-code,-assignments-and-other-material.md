@@ -109,7 +109,7 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
 * Jupyter notebooks: 
     * [Course and project description](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
-        * Alternatively,[NLP Newgroup Project](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU?usp=sharing)
+        * Alternatively,[NLP Newgroup Project](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_NLP_Newsgroups_Project.ipynb)
 
     * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
