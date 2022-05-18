@@ -105,43 +105,6 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
 ---
 
 # Module 2
-### Classes 1 & 2: 
-* Jupyter notebooks: 
-    * [Course and project description](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
-
-    * [Advanced Libraries for data manipulation/visualization and applications to ](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
-    * [Exploratory Data Analysis on the Titanic dataset: examples of tasks to solve](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb)
-    * Created or modified in class
-      - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_in_class_01NumPy_Pandas.ipynb)
-* The Titanic dataset
-  - [Description](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/datasets/Titanic_data_description.docx)
-  - [Actual dataset](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/datasets/TITANIC.csv)
-
-### Class 3: 
-- Jupyter notebooks: 
-  - [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
-   - [NLP project description](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU#scrollTo=1rEC5B5T4oam)
-
-### Class 4: 
-- Jupyter notebooks: 
-  - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
-    
-
-
-### Class 5: 
-* KNIME material
-  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/knime/Breast_Cancer_Analysis.knar)
-  - [KNIME Dowload website](https://www.knime.com/downloads)
-  - [KNIME Learning website](https://www.knime.com/learning)
-    - [Getting started guide](https://www.knime.com/getting-started-guide)
-    - [KNIME Overview](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/knime/OverviewKnime.pdf)
-      - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
-  - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
-
-
-
-
-# Module 2
 ### Classes 1-3: 
 * Jupyter notebooks: 
     * [Course and project description](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) 
