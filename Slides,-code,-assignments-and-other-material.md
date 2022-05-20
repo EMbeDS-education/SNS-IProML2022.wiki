@@ -119,7 +119,8 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
     * [Exploratory Data Analysis (EDA) on the Titanic Dataset & Project work](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2022/blob/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
 
-* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class0_Module2.xlsx)
+* Results of the Kahoot
+  - [Class 1](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class00_Module2.xlsx)
 
 
 ### Class 4-6: 
