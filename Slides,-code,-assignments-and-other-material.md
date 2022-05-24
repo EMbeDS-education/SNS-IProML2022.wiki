@@ -121,6 +121,7 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
 
 * Results of the Kahoot
   - [Class 1](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class00_Module2.xlsx)
+  - [Class 2](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class01_Module2.xlsx)
 
 
 ### Class 4-6: 
