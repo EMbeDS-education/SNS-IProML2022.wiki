@@ -140,7 +140,7 @@ https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/jupyter/jupyterNoteb
 * [Wisconsin Breast Cancer Dataset](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2022/main/jupyter/jupyterNotebooks/data/WBCD.csv)
 * Results of the Kahoot
   - [Class 4](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class04_Module2.xlsx), [Podium](https://create.kahoot.it/podium/live-game/273fe6f2-5f04-46ad-8321-c9acefc7ca78/1654527664651)
-  - [Class 5](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class05_Module2.xlsx)
+  - [Class 5](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class05_Module2.xlsx), [Podium](https://create.kahoot.it/podium/live-game/273fe6f2-5f04-46ad-8321-c9acefc7ca78/1654873344696)
   - [Class 6](https://github.com/EMbeDS-education/SNS-IProML2022/raw/main/kahoot/Class06_Module2.xlsx)
 ### Class 7: 
 
